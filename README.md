@@ -1,5 +1,7 @@
 # PythonASCIILighthouseStormTerminal
 
+**Web version:** https://lighthouse.sudarshantechlabs.com
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3](https://img.shields.io/badge/python-3-blue) ![Terminal](https://img.shields.io/badge/platform-terminal-lightgrey)
 
 > A red-and-white lighthouse on a rocky island, drawn in coloured ASCII letters in your terminal, its beam sweeping over a swelling sea through clear skies, rain, fog and storms, by day and by night.
